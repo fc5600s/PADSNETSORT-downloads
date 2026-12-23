@@ -1,3 +1,2 @@
 # PADSNETSORT-downloads
 ## PADSNETSORT.exe
-## PADSNETSORT_基本仕様書_Ver.1.0.0_20261221.pdf
